@@ -1,6 +1,6 @@
 ### Hi there :hand::sunglasses:
 
-![makiplays-retrowave](https://github.com/user-attachments/assets/6c4d1f54-026f-4272-8f3b-98b0b7d1a6ae)
+<img width="760" height="340" alt="cars" src="https://github.com/user-attachments/assets/f7da1d61-775a-4101-85b3-736e4f46d02c" />
 
 - 👋 Hi, how are you?
 - 💼 I’m work on Cybersecurity
